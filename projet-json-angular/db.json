@@ -1,0 +1,28 @@
+{
+  "personnes": [
+    {
+      "nom": "yamine",
+      "prenom": "bouzid",
+      "dateNaissance": "2000-11-15",
+      "id": "3567"
+    },
+    {
+      "id": "f6b7",
+      "nom": "gfdsq",
+      "prenom": "gfds",
+      "dateNaissance": "2000-10-10"
+    },
+    {
+      "id": "0cc9",
+      "nom": "gfdsq",
+      "prenom": "gfds",
+      "dateNaissance": "2000-10-10"
+    },
+    {
+      "id": "e8ce",
+      "nom": "gfdsq",
+      "prenom": "gfds",
+      "dateNaissance": "2000-10-10"
+    }
+  ]
+}
